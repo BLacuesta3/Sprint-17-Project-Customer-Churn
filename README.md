@@ -26,4 +26,21 @@ LightGBM Classifier
 
 CatBoost Classifier
 
-Model performance is assessed using the ROC-AUC metric to determine the best-performing model. After selecting the top model, the training data is upsampled to address class imbalance, and the model is retrained to evaluate whether upsampling improves its ROC-AUC score.
+Model performance is assessed using the ROC-AUC metric to determine the best-performing model. After selecting the top model, the training data is upsampled to address class imbalance, and the model is retrained to evaluate whether upsampling improves its ROC-AUC score. 
+
+Libaries Used In This Project:
+
+* pandas
+
+* matplotlib
+
+* seaborn
+
+* scikit-learn
+  
+* lightgbm
+
+* xgboost
+
+* catboost
+  
