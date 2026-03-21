@@ -1,5 +1,5 @@
 
-# 📉 Sprint 17 Project — Predicting Customer Churn  
+# 📉 Predicting Customer Churn Project
 **Machine Learning Classification | Telecom Analytics**
 
 ## 📌 Project Overview  
