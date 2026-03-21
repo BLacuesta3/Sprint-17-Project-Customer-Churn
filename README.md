@@ -1,46 +1,112 @@
-Project Title: Sprint 17 Project/ Predicting Customer Churn
 
-Task Presented In This Project: The telecom operator Interconnect would like to be able to forecast their churn of clients. If it's discovered that a user is planning to leave, they will be offered promotional codes and special plan options. 
+# 📉 Sprint 17 Project — Predicting Customer Churn  
+**Machine Learning Classification | Telecom Analytics**
 
-Project Description:
+## 📌 Project Overview  
+In this project, I developed a **machine learning classification model** to predict customer churn for the telecom company *Interconnect*.  
 
-This project focuses on solving a binary classification task using supervised machine learning to predict whether customers of the telecom operator Interconnect will churn (leave their current plans). The project includes a full data preprocessing pipeline, exploratory data analysis, and model development.
+The business objective is to **identify customers at risk of leaving**, allowing the company to take proactive actions such as offering promotions or customized plans to retain them.
 
-The workflow consists of the following components:
+---
 
-Data Cleaning & Preprocessing: Handling missing values, correcting data types, encoding categorical features, and preparing the dataset for modeling.
+## 🎯 Problem Statement  
+- Predict whether a customer will churn (binary classification)  
+- Enable targeted retention strategies  
+- Reduce customer loss and improve business performance  
 
-Exploratory Data Analysis (EDA): Visualizing customer demographics and service usage through histograms, countplots, and boxplots to better understand customer behavior and distributions.
+---
 
-Unsupervised EDA (Clustering): Applying clustering techniques to analyze relationships between customer charges (monthly and total) and customer demographics, helping uncover underlying patterns within the data.
+## 📂 Dataset  
+The dataset contains customer-level information, including:  
+- 👤 Customer demographics  
+- 📦 Service subscriptions  
+- 💳 Monthly and total charges  
+- 📊 Contract and billing details  
 
-For the predictive task, several supervised learning models are trained and evaluated, including:
+---
 
-Logistic Regression
+## 🛠️ Tools and Libraries Used  
+- 🐼 pandas  
+- 📊 matplotlib  
+- 📈 seaborn  
+- 🤖 scikit-learn  
+- ⚡ lightgbm  
+- 🚀 xgboost  
+- 🧠 catboost  
 
-Random Forest Classifier
+---
 
-XGBoost Classifier
+## 🔍 Methodology  
 
-LightGBM Classifier
+### 1️⃣ Data Cleaning & Preprocessing  
+- Handled missing values  
+- Corrected data types  
+- Encoded categorical variables  
+- Prepared features for modeling  
 
-CatBoost Classifier
+---
 
-Model performance is assessed using the ROC-AUC metric to determine the best-performing model. After selecting the top model, the training data is upsampled to address class imbalance, and the model is retrained to evaluate whether upsampling improves its ROC-AUC score. 
+### 2️⃣ Exploratory Data Analysis (EDA)  
+- Visualized distributions using histograms, countplots, and boxplots  
+- Analyzed customer demographics and service usage  
+- Identified patterns related to churn behavior  
 
-Libaries Used In This Project:
+---
 
-* pandas
+### 3️⃣ Unsupervised Analysis (Clustering)  
+- Applied clustering techniques  
+- Explored relationships between:  
+  - Monthly charges  
+  - Total charges  
+  - Customer demographics  
+- Uncovered hidden patterns in customer segments  
 
-* matplotlib
+---
 
-* seaborn
+### 4️⃣ Model Development  
 
-* scikit-learn
-  
-* lightgbm
+The following supervised learning models were trained and evaluated:
 
-* xgboost
+- 📊 Logistic Regression  
+- 🌲 Random Forest Classifier  
+- 🚀 XGBoost Classifier  
+- ⚡ LightGBM Classifier  
+- 🧠 CatBoost Classifier  
 
-* catboost
-  
+---
+
+### 5️⃣ Model Evaluation  
+- Primary metric: **ROC-AUC**  
+- Compared model performance to identify the best-performing algorithm  
+
+---
+
+### 6️⃣ Handling Class Imbalance  
+- Applied **upsampling techniques** to balance the dataset  
+- Retrained the best-performing model  
+- Evaluated performance improvement using ROC-AUC  
+
+---
+
+## 📊 Key Insights  
+- Customer behavior and contract type strongly influence churn  
+- Monthly charges and service usage patterns are key indicators  
+- Class imbalance significantly impacts model performance  
+- Ensemble models (boosting methods) typically outperform baseline models  
+
+---
+
+## 🚀 Conclusion  
+This project demonstrates how machine learning can be used to **predict customer churn and support business decision-making**.  
+
+By identifying at-risk customers, companies like Interconnect can:  
+- Improve retention strategies  
+- Reduce revenue loss  
+- Enhance customer satisfaction  
+
+---
+
+## 💡 Future Improvements  
+- Hyperparameter tuning for further performance gains  
+- Feature engineering (e.g., tenure-based features)  
+- Deployment of the model into a real-time prediction system  
